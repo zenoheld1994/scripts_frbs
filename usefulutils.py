@@ -8,7 +8,6 @@ class Config:
 config = Config()
 config_env = configparser.ConfigParser()
 config_env.read('config.env')
-
 obj_list = config_env.get('OBJ_NAMES','OBJ_LIST').split(",")
 for item in obj_list:
     item = item.strip()

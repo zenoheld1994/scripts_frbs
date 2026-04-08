@@ -86,8 +86,10 @@ def _get_budget(billing_account:str):
 # print(response)
 #print(response)
 # print(response)
+
 # print(_list_projects_in_billing_account(response[0]["name"]))
 # print(_list_projects_in_billing_account(auxiliar))
-respuesta = _get_budget(auxiliar)
-print(respuesta[0]["notifications_rule"].pubsub_topic)
+print(config.AUXILIAR)
+# respuesta = _get_budget(config.AUXILIAR)
+# print(respuesta[0]["notifications_rule"].pubsub_topic)
 
