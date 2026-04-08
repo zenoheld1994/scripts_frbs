@@ -86,7 +86,6 @@ def _get_budget(billing_account:str):
 # print(response)
 #print(response)
 # print(response)
-auxiliar= "billingAccounts/01ACAE-C95373-E35A34"
 # print(_list_projects_in_billing_account(response[0]["name"]))
 # print(_list_projects_in_billing_account(auxiliar))
 respuesta = _get_budget(auxiliar)
