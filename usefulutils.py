@@ -2,10 +2,13 @@ import configparser
 #How to make it without writing any hardcode?
 #We need an object config 
 
-class Config:
-    pass
+def init_config():
+    # config = Config()
+    config = configparser.ConfigParser()
+    config.read('config.env')
+    return config
 
-config = Config()
+config = init_config()
 config_env = configparser.ConfigParser()
 config_env.read('config.env')
 obj_list = config_env.get('OBJ_NAMES','OBJ_LIST').split(",")
@@ -20,10 +23,8 @@ for item in obj_list:
 
 
 
-def init_config():
-    config = configparser.ConfigParser()
-    config.read('config.env')
-    return config
+
+
 
 
 

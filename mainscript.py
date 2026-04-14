@@ -8,6 +8,7 @@ from google.cloud import billing_v1
 from google.cloud.billing import budgets_v1
 from usefulutils import config
 from google.type import money_pb2
+from validation_rules import _verify_owner_email
 
 
 # PROJECT_ID = google.auth.default()[1]
@@ -16,10 +17,13 @@ PROJECT_ID = config.PROJECT_PREFIX + PROJECT_ID_UNIQUE
 PUB_SUB_NAME = PROJECT_ID + config.TOPICS_STRING + config.PUB_SUB_NAME
 CURRENCY = config.CURRENCY
 AMOUNT = int(config.AMOUNT)
+# OWNER_STRING= _verify_owner_email(config.OWNER)
+#REMOVE
 OWNER_STRING = str(config.OWNER)
 OWNER_LABEL = str(config.LABEL_OWNER)
 BUDGET_PREFIX = config.BUDGET_PREFIX_NAME
 
+# print(OWNER_STRING)
 
 billing_client = billing_v1.CloudBillingClient()
 budget_client = budgets_v1.BudgetServiceClient()
@@ -136,8 +140,4 @@ def _delete_budgets(budgets:list)->list:
         response.append(budget_client.delete_budget(request=request))
     return response
     
-#def createbudget
-#def attach pubsub
-budgetsacquired = _get_budgets(config.AUXILIAR,PROJECT_ID)
-print(_delete_budgets(budgetsacquired))
 
