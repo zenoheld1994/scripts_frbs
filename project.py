@@ -23,7 +23,7 @@ def _create_project(project_name:str,user:str):
             project_id = project_name + "-" + suffix,
             display_name = project_name,
             labels = {
-                "owner" : "x" #FALTA ESTO
+                "owner" : "x" #FALTA
                 }
         )
         request = resourcemanager_v3.CreateProjectRequest(project=project)

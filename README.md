@@ -32,4 +32,32 @@ google managed encruptin key
 create eventarc
 enable eventarc API 
 enable cloud run admin API
+stop-billing-412354	
+createbilling account
+
+must check for permissions for viewing billing
+create budget
+savings on
+specific amonunt
+target amunt
+actions 
+70 and 71 trigger on Forecasted
+connect to a pub/sub topic
+emails to admins
+stopbilling
+event provider cloud pub sub message published 
+entry poing stop_billing
+requirements
+functions-framework==3.*
+slackclient==2.9.4
+google-api-python-client==2.131.0
+
+Cloud Pub/Sub needs the role roles/iam.serviceAccountTokenCreator granted to service account service-137314996378@gcp-sa-pubsub.iam.gserviceaccount.com on this project to create identity tokens. You can change this later.
+
+check if all projects inside the billing account have a budget
+if not assign a budget to each one
+and assign the pub sub to them base on the amount desired
+pip install google-cloud-resource-manager
+Cloud Resource Manager API
+
 
